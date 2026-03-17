@@ -1,0 +1,75 @@
+body{
+font-family: Arial;
+background:#f4f6f9;
+margin:0;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1e3a8a;
+color:white;
+padding:15px 40px;
+}
+
+.navbar a{
+color:white;
+margin-right:20px;
+text-decoration:none;
+}
+
+.container{
+padding:40px;
+}
+
+.login-container{
+width:350px;
+margin:120px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+input,select,textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#1d4ed8;
+transform:scale(1.05);
+}
+
+.card{
+background:white;
+padding:15px;
+margin:10px 0;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+select {
+  background: #fff;
+  cursor: pointer;
+}
+
+.waiting { color: orange; }
+.in_progress { color: blue; }
+.done { color: green; }
+.skipped { color: red; }
